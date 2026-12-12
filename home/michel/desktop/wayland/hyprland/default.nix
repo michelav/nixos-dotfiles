@@ -37,7 +37,6 @@ let
 in
 {
   imports = [
-    inputs.hyprland.homeManagerModules.default
     ./fuzzel.nix
     ./cliphist.nix
     ./uwsm.nix
@@ -67,7 +66,7 @@ in
     enable = true;
     # INFO: The hyprland package is also defined in the host section. Be careful to use the same package
     # TODO: Place hyprland package in a single configuration place so there won't be any conflicts
-    package = null;
+    package = hyprland;
     portalPackage = null;
     configType = "lua";
     settings =

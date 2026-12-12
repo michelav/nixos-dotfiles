@@ -37,7 +37,6 @@ in
     # Include the results of the hardware scan.
     inputs.home-manager.nixosModules.home-manager
     inputs.impermanence.nixosModules.impermanence
-    inputs.hyprland.nixosModules.default
     inputs.umbriel.nixosModules.default
     ../common/global
     ../common/users/michel.nix
