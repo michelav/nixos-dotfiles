@@ -78,17 +78,24 @@ in
     fi
   '';
 
-  programs.codex = {
-    enable = true;
-    skills = nixSkills;
+  programs = {
+    codex = {
+      enable = true;
+      skills = nixSkills;
 
-    # Do not manage config file. Let it be writable.
-    settings = null;
-  };
+      # Do not manage config file. Let it be writable.
+      settings = null;
+    };
 
-  programs.claude-code = {
-    enable = true;
-    skills = nixSkills;
-    settings = { };
+    claude-code = {
+      enable = true;
+      skills = nixSkills;
+      settings = { };
+    };
+    antigravity-cli = {
+      enable = true;
+      skills = nixSkills;
+      settings = { };
+    };
   };
 }
